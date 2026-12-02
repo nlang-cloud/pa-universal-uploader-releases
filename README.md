@@ -1,7 +1,7 @@
 # MacOS DVIDSHub Uploader — Releases
 
 Public downloads and update manifests for **MacOS DVIDSHub Uploader**.
-The application source repository is private. This repository contains:
+This repository contains:
 
 - `version.json` — the manifest installed apps use to find updates.
 - [Releases](https://github.com/nlang-cloud/pa-universal-uploader-releases/releases) — downloadable macOS app packages.
